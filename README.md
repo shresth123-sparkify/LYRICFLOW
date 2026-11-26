@@ -12,6 +12,9 @@ No backend · Everything stays on your device · Runs offline after first load
 
 ---
 
+# This is AI SLOP 100% 
+If you don't like AI, DON'T even look at this it is AI. I don't like AI also but as know LLMs with harnesses are just too addictive. 
+
 ## Table of Contents
 
 - [Quick Start](#quick-start)
