@@ -1,0 +1,3 @@
+# Keep bun's package cache inside the project directory.
+[install.cache]
+dir = ".cache/bun"
